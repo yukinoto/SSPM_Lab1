@@ -25,3 +25,4 @@ int main()
 	printf("%d\n",ans);
 	return 0;
 } 
+/* some changes for B3 */
