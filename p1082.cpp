@@ -47,3 +47,4 @@ int main()
 	printf("%lld\n",anti(n,p));
 	return 0;
 }
+/*changes for R12*/
