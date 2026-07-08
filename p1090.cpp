@@ -25,4 +25,4 @@ int main()
 	printf("%d\n",ans);
 	return 0;
 } 
-/* change for R11*/
+//merged changes

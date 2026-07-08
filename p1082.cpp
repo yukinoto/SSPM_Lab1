@@ -47,4 +47,4 @@ int main()
 	printf("%lld\n",anti(n,p));
 	return 0;
 }
-/* change for R11*/
+//merged changes
